@@ -1,0 +1,42 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Visual Studio / Rider / VSCode
+.vs/
+.vscode/
+.idea/
+*.sln
+*.csproj
+*.unityproj
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity meta cache & crash reports
+sysinfo.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Packages lock (keep if you want deterministic packages; ignore if you prefer)
+# Packages/packages-lock.json
+
+# Addressables build content
+[Aa]ssets/[Aa]ddressableAssetsData/*/*.bin*
+[Aa]ssets/[Aa]ddressableAssetsData/*/*.json
